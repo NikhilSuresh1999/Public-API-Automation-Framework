@@ -1,0 +1,49 @@
+<div>POST to https://dummyjson.com/products/add</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;title&quot;: &quot;Sleek Leather Computer&quot;,
+    &quot;description&quot;: &quot;Dolorum quis debitis voluptas rerum reprehenderit cupiditate. Asperiores voluptates soluta. Quo quas possimus hic sit similique. Aspernatur iste tenetur exercitationem dolore.&quot;,
+    &quot;price&quot;: 1940.73,
+    &quot;discountPercentage&quot;: 21.17,
+    &quot;rating&quot;: 3.83,
+    &quot;stock&quot;: 86,
+    &quot;brand&quot;: &quot;Murray Inc&quot;,
+    &quot;category&quot;: &quot;smartphones&quot;,
+    &quot;thumbnail&quot;: &quot;https://picsum.photos/320/200&quot;,
+    &quot;images&quot;: [
+        &quot;https://picsum.photos/720/348&quot;,
+        &quot;https://picsum.photos/1920/1200&quot;
+    ]
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Accept: application/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://dummyjson.com/products/add&#39; -H &#39;Accept: application/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;title&quot;: &quot;Sleek Leather Computer&quot;,
+    &quot;description&quot;: &quot;Dolorum quis debitis voluptas rerum reprehenderit cupiditate. Asperiores voluptates soluta. Quo quas possimus hic sit similique. Aspernatur iste tenetur exercitationem dolore.&quot;,
+    &quot;price&quot;: 1940.73,
+    &quot;discountPercentage&quot;: 21.17,
+    &quot;rating&quot;: 3.83,
+    &quot;stock&quot;: 86,
+    &quot;brand&quot;: &quot;Murray Inc&quot;,
+    &quot;category&quot;: &quot;smartphones&quot;,
+    &quot;thumbnail&quot;: &quot;https://picsum.photos/320/200&quot;,
+    &quot;images&quot;: [
+        &quot;https://picsum.photos/720/348&quot;,
+        &quot;https://picsum.photos/1920/1200&quot;
+    ]
+}&#39;
+    </div>
+
