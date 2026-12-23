@@ -1,0 +1,49 @@
+<div>POST to https://dummyjson.com/products/add</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;title&quot;: &quot;Incredible Granite Pants&quot;,
+    &quot;description&quot;: &quot;Illum beatae reiciendis saepe excepturi quas tempore. Ea nobis maiores quis necessitatibus asperiores non quae. Recusandae suscipit natus doloremque tempora sint repudiandae qui.&quot;,
+    &quot;price&quot;: 1900.09,
+    &quot;discountPercentage&quot;: 22.69,
+    &quot;rating&quot;: 3.75,
+    &quot;stock&quot;: 47,
+    &quot;brand&quot;: &quot;Treutel, Emmerich and Keeling&quot;,
+    &quot;category&quot;: &quot;smartphones&quot;,
+    &quot;thumbnail&quot;: &quot;https://picsum.photos/1600/1200&quot;,
+    &quot;images&quot;: [
+        &quot;https://picsum.photos/1600/1200&quot;,
+        &quot;https://picsum.photos/640/200&quot;
+    ]
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Accept: application/json</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://dummyjson.com/products/add&#39; -H &#39;Accept: application/json&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;title&quot;: &quot;Incredible Granite Pants&quot;,
+    &quot;description&quot;: &quot;Illum beatae reiciendis saepe excepturi quas tempore. Ea nobis maiores quis necessitatibus asperiores non quae. Recusandae suscipit natus doloremque tempora sint repudiandae qui.&quot;,
+    &quot;price&quot;: 1900.09,
+    &quot;discountPercentage&quot;: 22.69,
+    &quot;rating&quot;: 3.75,
+    &quot;stock&quot;: 47,
+    &quot;brand&quot;: &quot;Treutel, Emmerich and Keeling&quot;,
+    &quot;category&quot;: &quot;smartphones&quot;,
+    &quot;thumbnail&quot;: &quot;https://picsum.photos/1600/1200&quot;,
+    &quot;images&quot;: [
+        &quot;https://picsum.photos/1600/1200&quot;,
+        &quot;https://picsum.photos/640/200&quot;
+    ]
+}&#39;
+    </div>
+
